@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://apfinov.fr/</loc><xhtml:link rel="alternate" hreflang="fr" href="https://apfinov.fr/"/><xhtml:link rel="alternate" hreflang="en" href="https://apfinov.fr/en/"/></url>
+  <url><loc>https://apfinov.fr/en/</loc><xhtml:link rel="alternate" hreflang="fr" href="https://apfinov.fr/"/><xhtml:link rel="alternate" hreflang="en" href="https://apfinov.fr/en/"/></url>
+  <url><loc>https://apfinov.fr/formats-accompagnement.html</loc><xhtml:link rel="alternate" hreflang="fr" href="https://apfinov.fr/formats-accompagnement.html"/><xhtml:link rel="alternate" hreflang="en" href="https://apfinov.fr/en/offers.html"/></url>
+  <url><loc>https://apfinov.fr/en/offers.html</loc><xhtml:link rel="alternate" hreflang="fr" href="https://apfinov.fr/formats-accompagnement.html"/><xhtml:link rel="alternate" hreflang="en" href="https://apfinov.fr/en/offers.html"/></url>
+  <url><loc>https://apfinov.fr/a-propos.html</loc><xhtml:link rel="alternate" hreflang="fr" href="https://apfinov.fr/a-propos.html"/><xhtml:link rel="alternate" hreflang="en" href="https://apfinov.fr/en/about.html"/></url>
+  <url><loc>https://apfinov.fr/en/about.html</loc><xhtml:link rel="alternate" hreflang="fr" href="https://apfinov.fr/a-propos.html"/><xhtml:link rel="alternate" hreflang="en" href="https://apfinov.fr/en/about.html"/></url>
+  <url><loc>https://apfinov.fr/contact.html</loc><xhtml:link rel="alternate" hreflang="fr" href="https://apfinov.fr/contact.html"/><xhtml:link rel="alternate" hreflang="en" href="https://apfinov.fr/en/contact.html"/></url>
+  <url><loc>https://apfinov.fr/en/contact.html</loc><xhtml:link rel="alternate" hreflang="fr" href="https://apfinov.fr/contact.html"/><xhtml:link rel="alternate" hreflang="en" href="https://apfinov.fr/en/contact.html"/></url>
+  <url><loc>https://apfinov.fr/mentions-legales.html</loc><xhtml:link rel="alternate" hreflang="fr" href="https://apfinov.fr/mentions-legales.html"/><xhtml:link rel="alternate" hreflang="en" href="https://apfinov.fr/en/legal.html"/></url>
+  <url><loc>https://apfinov.fr/en/legal.html</loc><xhtml:link rel="alternate" hreflang="fr" href="https://apfinov.fr/mentions-legales.html"/><xhtml:link rel="alternate" hreflang="en" href="https://apfinov.fr/en/legal.html"/></url>
+  <url><loc>https://apfinov.fr/faq.html</loc><xhtml:link rel="alternate" hreflang="fr" href="https://apfinov.fr/faq.html"/><xhtml:link rel="alternate" hreflang="en" href="https://apfinov.fr/en/faq.html"/></url>
+  <url><loc>https://apfinov.fr/en/faq.html</loc><xhtml:link rel="alternate" hreflang="fr" href="https://apfinov.fr/faq.html"/><xhtml:link rel="alternate" hreflang="en" href="https://apfinov.fr/en/faq.html"/></url>
+</urlset>
