@@ -594,3 +594,61 @@ a.card:hover{border-color:var(--navy)}
 .drawer .dnum{color:#fff}
 .drawer>summary b{color:var(--gl)}
 .nav a.t::after{background:var(--green)}
+/* Accueil : logo et textes du haut de page réduits */
+@media (min-width:1241px){
+  .home .top .wrap{height:96px}.home .brand img{height:54px}
+  .home .top.scrolled .wrap{height:80px}.home .top.scrolled .brand img{height:46px}
+}
+.home .claim{font-size:clamp(14px,1.7vw,19px)}
+.home .spec{font-size:clamp(12px,1.3vw,15px)}
+.home .hero h1{font-size:clamp(23px,2.8vw,34px)}
+.home .center-hero .lead{font-size:clamp(16px,1.6vw,20px)}
+/* Formats d'accompagnement : polices et espaces resserrés */
+body:has(.fmt-body) .page-head{padding-top:clamp(28px,3.5vw,48px);padding-bottom:0}
+body:has(.fmt-body) .fmt-title{font-size:clamp(23px,2.6vw,32px);margin-bottom:clamp(12px,1.6vw,20px)}
+body:has(.fmt-body) .fmt-lead{font-size:clamp(15px,1.2vw,17px)}
+body:has(.fmt-body) .band:has(.fmt-body){padding:clamp(28px,3vw,40px) 0 clamp(36px,4vw,56px)}
+.fmt-body .offers-list{gap:10px}
+.fmt-body .drawer>summary{padding:14px 56px 14px 22px;gap:2px}
+.fmt-body .drawer .dnum{font-size:clamp(16px,1.35vw,18px)}
+.fmt-body .drawer>summary b{font-size:14.5px}
+.fmt-body .drawer>summary::after{font-size:26px;right:22px}
+.fmt-body .offer{gap:16px;padding:20px 22px}
+.fmt-body .offer .fmt{margin-top:0;gap:6px}
+.fmt-body .offer .fmt div{font-size:14px}
+.fmt-body .offer .lead{font-size:15.5px;margin-bottom:14px!important}
+.fmt-body .points{gap:8px}
+.fmt-body .points li{padding:12px 16px 12px 46px;border-radius:12px;font-size:15px}
+.fmt-body .points li::before{left:17px;top:15px}
+.fmt-body .points span{font-size:14px;margin-top:2px}
+.fmt-body .offer .note{font-size:14px}
+/* Formats : graphique plus compact */
+@media (min-width:901px){.fmt-body{grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:clamp(24px,4vw,56px)}}
+.fmt-graph .journey.steps.v{max-width:372px;margin-left:auto!important}
+/* Formats : pastilles moins larges, plus d'air */
+@media (min-width:901px){.fmt-body{max-width:1100px;margin-left:auto;margin-right:auto;grid-template-columns:400px minmax(0,1fr);gap:clamp(28px,4vw,60px)}}
+.fmt-graph .journey.steps.v{max-width:400px}
+.fmt-body .offers-list{gap:20px}
+body:has(.fmt-body) .band:has(.fmt-body){padding-top:clamp(44px,4.5vw,64px)}
+/* Qui suis-je : police un peu plus petite, interlignes légèrement resserrés */
+.about-top .statement{font-size:clamp(17px,1.45vw,19px);line-height:1.5}
+.sign2{font-size:clamp(16px,1.5vw,18px);line-height:1.5}
+.about-body .block h2{font-size:clamp(21px,2vw,24px)}
+.about-body .block>p,.about-body .timeline li span,.edu-list li{font-size:17px;line-height:1.6}
+.about-body .timeline li strong{font-size:17px}
+.about-body .block{margin-top:38px}
+.about-body .timeline{gap:15px}
+.about-body .timeline li::before{top:10px}.about-body .edu-list li::before{top:10px}
+/* Qui suis-je : encore un peu plus compact */
+.about-top .statement{font-size:clamp(16px,1.35vw,18px)}
+.sign2{font-size:clamp(15.5px,1.4vw,17px);margin-top:14px}
+.about-top h1{font-size:clamp(23px,2.5vw,31px)}
+.role-line{font-size:clamp(17px,1.7vw,20px)}
+.about-body .block h2{font-size:clamp(20px,1.85vw,22px)}
+.about-body .block>p,.about-body .timeline li span,.edu-list li{font-size:16px;line-height:1.55}
+.about-body .timeline li strong{font-size:16px}
+.about-body .block{margin-top:30px}
+.about-body .block h2{margin-bottom:10px}
+.about-body .timeline{gap:12px}
+.about-body .edu-list{gap:6px}
+.about-body .timeline li::before,.about-body .edu-list li::before{top:9px}
